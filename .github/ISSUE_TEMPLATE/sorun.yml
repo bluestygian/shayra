@@ -1,0 +1,28 @@
+name: Problem / Sorun / مشكلة
+description: Something does not work. Write in Turkish, English or Arabic.
+body:
+  - type: textarea
+    id: ne
+    attributes:
+      label: What happened? / Ne oldu? / ماذا حدث؟
+      description: What did you do, what did you expect, what did you see? A screenshot helps. / Ne yaptın, ne bekledin, ne gördün? Ekran görüntüsü işe yarar.
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version / Mac ve macOS sürümü / جهاز Mac وإصدار macOS
+      placeholder: MacBook Air M2, macOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Shayra version / Shayra sürümü / إصدار Shayra
+      placeholder: "2.1"
+  - type: textarea
+    id: gunluk
+    attributes:
+      label: Log / Günlük / السجل
+      description: "canli.log (live) and motor.log (songs) are in ~/Library/Application Support/Shayra"
+      render: text
